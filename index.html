@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mário Ângelo de Barros Moura | Desenvolvedor & Designer de Produto</title>
+  <meta name="description" content="Portfólio profissional e currículo de Mário Ângelo de Barros Moura — Desenvolvedor (Java, HTML, CSS, JS), Designer de Produto (Fatec Tatuapé) e Bacharel em Administração (UNIVESP).">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barra de Navegação -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">Mário<span class="gradient-text">.dev</span></a>
+      
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#formacao">Formação</a>
+        <a href="#competencias">Competências</a>
+        <a href="#links">Links</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Alternar tema claro/escuro" title="Alternar Tema">
+          <svg id="sunIcon" class="hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="moonIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="printBtn" class="btn btn-outline btn-sm" title="Salvar como PDF / Imprimir Currículo">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span>Salvar PDF</span>
+        </button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-only" aria-label="Abrir Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+      <div class="hero-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <div class="badge">
+            <span class="pulse-dot"></span>
+            São Paulo, SP • Disponível para Projetos e Oportunidades
+          </div>
+          <h1>Mário Ângelo de <span class="gradient-text">Barros Moura</span></h1>
+          <p class="subtitle">
+            Desenvolvedor (Java, HTML, CSS, JS) • Designer de Produto (Fatec Tatuapé) • Bacharel em Administração (UNIVESP)
+          </p>
+          <p class="hero-desc">
+            Profissional multidisciplinar que integra desenvolvimento de software, design industrial, análise de dados e sólida formação técnica para criar soluções funcionais, viáveis e orientadas a resultados.
+          </p>
+          <div class="hero-cta">
+            <a href="#projetos" class="btn btn-primary">Ver Portfólio</a>
+            <a href="#links" class="btn btn-secondary">Conexões & Links</a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="code-window">
+            <div class="window-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="window-title">perfil_profissional.js</span>
+            </div>
+            <pre class="code-body"><code><span class="kw">const</span> <span class="var">profissional</span> = {
+  <span class="prop">nome</span>: <span class="str">"Mário Ângelo de Barros Moura"</span>,
+  <span class="prop">local</span>: <span class="str">"São Paulo - SP"</span>,
+  <span class="prop">stack</span>: [<span class="str">"Java"</span>, <span class="str">"HTML5"</span>, <span class="str">"CSS3"</span>, <span class="str">"JavaScript"</span>],
+  <span class="prop">design_e_cad</span>: [<span class="str">"AutoCAD 2027"</span>, <span class="str">"Revit"</span>, <span class="str">"Blender"</span>],
+  <span class="prop">dados</span>: [<span class="str">"Power BI"</span>, <span class="str">"Excel"</span>, <span class="str">"Gestão"</span>],
+  <span class="prop">github</span>: <span class="str">"marioabm.github.io"</span>,
+  <span class="prop">lab</span>: <span class="str">"dev1.github.io"</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre Mim -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Perfil Profissional</span>
+          <h2>Visão Multidisciplinar & Técnica</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <h3>Desenvolvimento & Tecnologia</h3>
+            <p>
+              Conhecimento sólido em desenvolvimento front-end e back-end com <strong>Java, HTML5, CSS3 e JavaScript</strong>, aliado à experiência prática com Node.js, VS Code, bancos de dados, análise de indicadores no <strong>Power BI</strong> e infraestrutura de hardware e redes.
+            </p>
+          </div>
+          <div class="about-card reveal">
+            <h3>Design de Produto & Engenharia</h3>
+            <p>
+              Concluindo a graduação em <strong>Tecnologia em Design de Produto na Fatec Tatuapé</strong>, com foco em prototipagem, modelagem 3D (Blender, AutoCAD, Revit), manufatura aditiva (impressão 3D FDM), ergonomia e viabilidade financeira de produtos.
+            </p>
+          </div>
+          <div class="about-card reveal">
+            <h3>Gestão & Formação Técnica</h3>
+            <p>
+              Formação em <strong>Administração (UNIVESP)</strong>, vivência empreendedora na gestão industrial e e-commerce, certificação como <strong>Guia de Turismo</strong>, currículo cadastrado na plataforma <strong>Lattes</strong> e diversos cursos técnicos pelo <strong>SENAI e SENAC São Paulo</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfólio Selecionado</span>
+          <h2>Projetos & Desenvolvimentos</h2>
+          <p>Soluções reais desenvolvidas nas áreas de design de produto, análise de dados, gestão e tecnologia.</p>
+        </div>
+
+        <div class="filter-bar reveal" id="filterBar">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="design">Design de Produto</button>
+          <button class="filter-btn" data-filter="dados">Dados & Gestão</button>
+          <button class="filter-btn" data-filter="dev">Web & Sistemas</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Projeto 1 -->
+          <article class="project-card reveal" data-category="design">
+            <div class="project-top">
+              <span class="project-category">Design de Produto • Fatec Tatuapé</span>
+              <span class="project-year">2025 – 2026</span>
+            </div>
+            <h3>Monopleg Eat Assistant</h3>
+            <p>
+              Desenvolvimento de produto assistivo para alimentação, com foco em acessibilidade, ergonomia e redução de custos de manufatura através de bandeja têxtil térmica dobrável e análise de ponto de equilíbrio financeiro.
+            </p>
+            <div class="tag-list">
+              <span>Design Inclusivo</span>
+              <span>Prototipagem</span>
+              <span>Viabilidade Econômica</span>
+            </div>
+          </article>
+
+          <!-- Projeto 2 -->
+          <article class="project-card reveal" data-category="dados">
+            <div class="project-top">
+              <span class="project-category">Business Intelligence • UNIVESP</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Rumo ao Topo BI — Gestão e Indicadores</h3>
+            <p>
+              Dashboard analítico desenvolvido no Microsoft Power BI para controle de estoque, precificação, lucratividade e prazos de fornecedores aplicado à operação real da Rumo ao Topo Joias.
+            </p>
+            <div class="tag-list">
+              <span>Power BI</span>
+              <span>Análise de Dados</span>
+              <span>Gestão Estratégica</span>
+            </div>
+          </article>
+
+          <!-- Projeto 3 -->
+          <article class="project-card reveal" data-category="design">
+            <div class="project-top">
+              <span class="project-category">Sustentabilidade & Mobiliário</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>CUBO VIVO — Mobiliário Modular</h3>
+            <p>
+              Concepção de mobiliário infantil modular sustentável utilizando madeira de palete e ecoladrilhos (garrafas PET), desenvolvido para projetos sociais (A.C.C Vila dos Heróis e Núcleo Casa Verde).
+            </p>
+            <div class="tag-list">
+              <span>Ecodesign</span>
+              <span>Modelagem 3D</span>
+              <span>Impacto Social</span>
+            </div>
+          </article>
+
+          <!-- Projeto 4 -->
+          <article class="project-card reveal" data-category="design">
+            <div class="project-top">
+              <span class="project-category">Design de Embalagem • Fatec</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Redesign Biscoitos Sortidos Princesa</h3>
+            <p>
+              Projeto completo de redesign estrutural e gráfico de embalagem para a linha Princesa (Vieira), integrando identidade visual, proteção do produto e posicionamento de mercado.
+            </p>
+            <div class="tag-list">
+              <span>Design Gráfico</span>
+              <span>Embalagens</span>
+              <span>Branding</span>
+            </div>
+          </article>
+
+          <!-- Projeto 5 -->
+          <article class="project-card reveal" data-category="dados">
+            <div class="project-top">
+              <span class="project-category">Pesquisa & Marketing • TCC UNIVESP</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Do Clique à Fidelização</h3>
+            <p>
+              Trabalho de Conclusão de Curso (Bacharelado em Administração) investigando o uso estratégico das redes sociais na atração e retenção de clientes no pequeno varejo de Aparecida - SP.
+            </p>
+            <div class="tag-list">
+              <span>Marketing Digital</span>
+              <span>Pequeno Varejo</span>
+              <span>Administração</span>
+            </div>
+          </article>
+
+          <!-- Projeto 6 -->
+          <article class="project-card reveal" data-category="dev">
+            <div class="project-top">
+              <span class="project-category">Desenvolvimento Web • GitHub Pages</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Ecossistema Web & Portfólio Técnico</h3>
+            <p>
+              Desenvolvimento de interfaces responsivas e aplicações web em HTML5, CSS3 e JavaScript puro (Vanilla JS), hospedadas nos ambientes marioabm.github.io e dev1.github.io.
+            </p>
+            <div class="tag-list">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Java</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formação Acadêmica e Técnica -->
+    <section id="formacao" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Qualificação</span>
+          <h2>Formação Acadêmica & Cursos Técnicos</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Conclusão em 2026</span>
+              <h3>Tecnologia em Design de Produto</h3>
+              <p class="institution">Fatec Tatuapé — Faculdade de Tecnologia de São Paulo</p>
+              <p>Desenvolvimento de produtos, ergonomia, materiais, processos de fabricação, modelagem CAD/3D, design de embalagens e gestão de projetos.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Conclusão em 2026</span>
+              <h3>Bacharelado em Administração</h3>
+              <p class="institution">UNIVESP — Universidade Virtual do Estado de São Paulo</p>
+              <p>Gestão financeira, processos operacionais, marketing, inteligência de negócios (BI) e planejamento estratégico.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Formação Superior</span>
+              <h3>Estudos em Engenharia Civil</h3>
+              <p class="institution">Disciplinas Técnicas e Estruturais</p>
+              <p>Conhecimentos em estruturas de concreto armado, aço e madeira, geotecnia, obras hidráulicas, BIM e projetos de infraestrutura.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Certificações Profissionais</span>
+              <h3>Cursos Técnicos e Qualificações — SENAI & SENAC SP</h3>
+              <p class="institution">Diversas Unidades em São Paulo • Habilitação como Guia de Turismo</p>
+              <p>Múltiplos certificados nas áreas de tecnologia, eletrônica, processos técnicos, idiomas (Inglês — SENAC Itaquera) e turismo, devidamente registrados em histórico e Currículo Lattes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competências Técnicas -->
+    <section id="competencias" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Habilidades</span>
+          <h2>Competências & Ferramentas</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-box reveal">
+            <h3>Linguagens & Web</h3>
+            <div class="skill-pills">
+              <span class="pill highlight">Java</span>
+              <span class="pill highlight">HTML5</span>
+              <span class="pill highlight">CSS3</span>
+              <span class="pill highlight">JavaScript (ES6+)</span>
+              <span class="pill">Node.js</span>
+              <span class="pill">Git & GitHub Pages</span>
+              <span class="pill">VS Code</span>
+            </div>
+          </div>
+
+          <div class="skill-box reveal">
+            <h3>Design, CAD & 3D</h3>
+            <div class="skill-pills">
+              <span class="pill">AutoCAD 2027</span>
+              <span class="pill">Autodesk Revit & Dynamo</span>
+              <span class="pill">Blender 3D</span>
+              <span class="pill">Impressão 3D FDM</span>
+              <span class="pill">Prototipagem Rápida</span>
+              <span class="pill">Design de Embalagens</span>
+            </div>
+          </div>
+
+          <div class="skill-box reveal">
+            <h3>Dados, Gestão & Sistemas</h3>
+            <div class="skill-pills">
+              <span class="pill">Microsoft Power BI</span>
+              <span class="pill">Excel Avançado</span>
+              <span class="pill">Windows & Linux</span>
+              <span class="pill">Hardware & Infraestrutura</span>
+              <span class="pill">Eletrônica Aplicada</span>
+              <span class="pill">Normas ABNT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hub de Links Estilo Linktree -->
+    <section id="links" class="section">
+      <div class="container linktree-wrapper">
+        <div class="section-header reveal">
+          <span class="section-tag">Hub Digital • Linktree</span>
+          <h2>Conecte-se Comigo</h2>
+          <p>Acesse meus repositórios, redes profissionais e portfólios diretamente abaixo.</p>
+        </div>
+
+        <div class="linktree-container reveal">
+          <a href="https://marioabm.github.io" target="_blank" rel="noopener noreferrer" class="link-card">
+            <div class="link-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </div>
+            <div class="link-info">
+              <strong>GitHub Principal</strong>
+              <span>marioabm.github.io</span>
+            </div>
+            <span class="link-arrow">↗</span>
+          </a>
+
+          <a href="https://dev1.github.io" target="_blank" rel="noopener noreferrer" class="link-card">
+            <div class="link-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <div class="link-info">
+              <strong>Ambiente Dev & Laboratório</strong>
+              <span>dev1.github.io</span>
+            </div>
+            <span class="link-arrow">↗</span>
+          </a>
+
+          <a href="https://www.instagram.com/mariobm.moura" target="_blank" rel="noopener noreferrer" class="link-card">
+            <div class="link-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+            <div class="link-info">
+              <strong>Instagram</strong>
+              <span>@mariobm.moura</span>
+            </div>
+            <span class="link-arrow">↗</span>
+          </a>
+
+          <!-- Substitua o href="#" pela URL do seu LinkedIn assim que finalizar a criação -->
+          <a href="#" id="linkedinBtn" class="link-card">
+            <div class="link-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div class="link-info">
+              <strong>LinkedIn Profissional</strong>
+              <span>Perfil em atualização (adicione sua URL no HTML)</span>
+            </div>
+            <span class="link-arrow">↗</span>
+          </a>
+
+          <a href="http://lattes.cnpq.br/" target="_blank" rel="noopener noreferrer" class="link-card">
+            <div class="link-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <div class="link-info">
+              <strong>Currículo Lattes (CNPq)</strong>
+              <span>Histórico acadêmico, formações técnicas e produções</span>
+            </div>
+            <span class="link-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="currentYear"></span> Mário Ângelo de Barros Moura • São Paulo, SP.</p>
+      <p class="footer-sub">Desenvolvido em HTML5, CSS3 e JavaScript puro.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
